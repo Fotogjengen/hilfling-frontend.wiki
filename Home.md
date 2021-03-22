@@ -31,4 +31,7 @@ The components are grouped in folders that represents a specific part of the web
 ### files in the src folder
 **index.tsx:** This file is the file the entire webpage is rendered from, and contains the Root component. The root component contains the header and footer so that they are always rendered, no matter what page you are on. In addition it includes the Routes component, that can be read more about bellow. 
 
+### figma
+Link to figma: https://www.figma.com/file/umh8QbNm8fKo8UlhwUGXFZ/Hilfling?node-id=0%3A1
+
 **Routes.tsx:** This component contains all routes that it is possible to route to in our application. The Security component is what decides 
